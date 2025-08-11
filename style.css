@@ -1,0 +1,15 @@
+.logo {
+    height: 80px;
+    width: 80px;
+}
+
+.h {
+    display: flex;
+    justify-content: space-between;
+
+}
+
+.ahrefa {
+    display: flex;
+    justify-content: space-between;
+}
